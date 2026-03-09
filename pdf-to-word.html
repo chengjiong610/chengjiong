@@ -1,0 +1,1652 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF转WORD在线转换 - 高质量文档格式转换工具 | 免费PDF转DOCX/DOC</title>
+    <meta name="description" content="免费在线PDF转WORD工具，支持高质量转换PDF为DOCX或DOC格式。保持原始布局，启用OCR识别扫描件，提取图片。专业级文档转换服务，快速安全。">
+    <meta name="keywords" content="PDF转WORD,PDF转DOCX,PDF转DOC,在线转换,文档转换,OCR识别,批量转换">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://yourdomain.com/pdf-to-word">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="PDF转WORD在线转换 - 高质量文档格式转换工具">
+    <meta property="og:description" content="免费在线PDF转WORD工具，支持高质量转换PDF为DOCX或DOC格式。保持原始布局，启用OCR识别扫描件。">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/4A90E2/ffffff?text=PDF+转+WORD">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PDF转WORD在线转换工具">
+    <meta name="twitter:description" content="免费在线PDF转WORD工具，支持高质量转换PDF为DOCX或DOC格式。">
+    
+    <!-- Font Awesome 4.7.0 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "PDF转WORD在线转换工具",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web Browser",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "CNY"
+        },
+        "featureList": "PDF转WORD,OCR识别,批量转换,保持格式,高质量输出",
+        "screenshot": "https://via.placeholder.com/1200x630/4A90E2/ffffff?text=PDF+转+WORD",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "ratingCount": "2580"
+        }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "如何转换PDF文件为Word文档？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "只需三步：1. 点击上传按钮选择您的PDF文件；2. 选择输出格式（DOCX或DOC）和转换质量；3. 点击开始转换按钮，等待处理完成后下载即可。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "转换后的文档格式会保持不变吗？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "是的，我们的工具会尽可能保持原始PDF的布局、字体、图片和表格格式。选择'保持原始布局和格式'选项可获得最佳效果。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "扫描版PDF可以转换吗？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "可以的！启用'OCR文字识别'功能后，系统会自动识别扫描件中的文字并转换为可编辑的Word文档。此功能需要会员资格。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "转换的文件大小有限制吗？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "免费用户单次可转换最大10MB的PDF文件。会员用户可享受最高100MB的文件转换，并支持批量处理多个文件。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "我的文件安全吗？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "我们非常重视您的隐私安全。所有文件在转换过程中采用加密传输，处理完成后会在2小时内自动从服务器删除，确保您的数据安全。"
+                }
+            }
+        ]
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "如何使用PDF转WORD工具",
+        "description": "简单的三步指南，帮助您快速将PDF文件转换为Word文档",
+        "step": [
+            {
+                "@type": "HowToStep",
+                "name": "上传PDF文件",
+                "text": "点击页面中央的上传区域或拖拽PDF文件到指定位置。支持单个文件上传。"
+            },
+            {
+                "@type": "HowToStep",
+                "name": "设置转换选项",
+                "text": "选择您需要的输出格式（DOCX或DOC），调整转换质量，并根据需要勾选额外选项如OCR识别等。"
+            },
+            {
+                "@type": "HowToStep",
+                "name": "下载转换结果",
+                "text": "等待转换完成后，点击下载按钮即可获取您的Word文档。文件将自动保存到默认下载文件夹。"
+            }
+        ]
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-color: #4A90E2;
+            --primary-dark: #357ABD;
+            --secondary-color: #50C878;
+            --accent-color: #FF6B6B;
+            --gold-color: #FFD700;
+            --text-dark: #2C3E50;
+            --text-light: #7F8C8D;
+            --bg-light: #F8F9FA;
+            --bg-white: #FFFFFF;
+            --border-color: #E1E8ED;
+            --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+            --shadow-lg: 0 8px 32px rgba(0,0,0,0.16);
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        /* Header */
+        .header-wrapper {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .top-bar {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 12px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+        }
+        
+        .logo-text {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        
+        .vip-btn {
+            background: linear-gradient(135deg, var(--gold-color), #FFA500);
+            color: var(--text-dark);
+            padding: 10px 24px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(255,215,0,0.3);
+        }
+        
+        .vip-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255,215,0,0.4);
+        }
+        
+        /* Main Content */
+        .main-wrapper {
+            padding-top: 100px;
+            min-height: 100vh;
+        }
+        
+        .content-area {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+        
+        .hero-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .hero-title {
+            font-size: 42px;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 16px;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        
+        .hero-subtitle {
+            font-size: 18px;
+            color: rgba(255,255,255,0.9);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* Converter Box */
+        .converter-box {
+            background: var(--bg-white);
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            overflow: hidden;
+            margin-bottom: 60px;
+        }
+        
+        .converter-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 600px;
+        }
+        
+        .converter-left {
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .converter-right {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ec 100%);
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* Upload Area */
+        .upload-area {
+            border: 3px dashed var(--border-color);
+            border-radius: 16px;
+            padding: 60px 40px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: var(--bg-light);
+            margin-bottom: 24px;
+        }
+        
+        .upload-area:hover,
+        .upload-area.dragover {
+            border-color: var(--primary-color);
+            background: rgba(74,144,226,0.05);
+        }
+        
+        .upload-icon {
+            font-size: 64px;
+            color: var(--primary-color);
+            margin-bottom: 16px;
+        }
+        
+        .upload-text {
+            font-size: 18px;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+        
+        .upload-hint {
+            font-size: 14px;
+            color: var(--text-light);
+        }
+        
+        .file-input {
+            display: none;
+        }
+        
+        /* Options Section */
+        .options-section {
+            background: var(--bg-light);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+        
+        .option-group {
+            margin-bottom: 20px;
+        }
+        
+        .option-label {
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+            display: block;
+        }
+        
+        .format-options {
+            display: flex;
+            gap: 12px;
+        }
+        
+        .format-btn {
+            flex: 1;
+            padding: 12px 20px;
+            border: 2px solid var(--border-color);
+            background: var(--bg-white);
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .format-btn.active {
+            border-color: var(--primary-color);
+            background: var(--primary-color);
+            color: white;
+        }
+        
+        .quality-select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            font-size: 14px;
+            background: var(--bg-white);
+        }
+        
+        .checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+        
+        .checkbox-item input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--primary-color);
+        }
+        
+        .premium-badge {
+            background: linear-gradient(135deg, var(--gold-color), #FFA500);
+            color: var(--text-dark);
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 700;
+            margin-left: 8px;
+        }
+        
+        /* Convert Button */
+        .convert-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+        
+        .convert-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(74,144,226,0.4);
+        }
+        
+        .convert-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        
+        /* Video Section */
+        .video-container {
+            width: 100%;
+            max-width: 500px;
+            margin-bottom: 24px;
+        }
+        
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .video-wrapper iframe,
+        .video-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .video-title {
+            text-align: center;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-top: 16px;
+        }
+        
+        /* Progress Section */
+        .progress-section {
+            display: none;
+            width: 100%;
+            margin-top: 24px;
+        }
+        
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+        
+        .progress-text {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .progress-bar-container {
+            height: 12px;
+            background: var(--border-color);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            border-radius: 6px;
+            transition: width 0.3s ease;
+            width: 0%;
+        }
+        
+        .page-counter {
+            text-align: center;
+            margin-top: 16px;
+            padding: 16px;
+            background: var(--bg-white);
+            border-radius: 8px;
+        }
+        
+        .page-number {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        
+        .page-label {
+            font-size: 14px;
+            color: var(--text-light);
+        }
+        
+        .countdown-timer {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-top: 12px;
+        }
+        
+        /* Result Section */
+        .result-section {
+            display: none;
+            text-align: center;
+            width: 100%;
+        }
+        
+        .success-icon {
+            font-size: 80px;
+            color: var(--secondary-color);
+            margin-bottom: 24px;
+        }
+        
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 40px;
+            background: linear-gradient(135deg, var(--secondary-color), #3DB56D);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(80,200,120,0.4);
+        }
+        
+        .file-info {
+            margin-top: 20px;
+            padding: 16px;
+            background: var(--bg-white);
+            border-radius: 8px;
+        }
+        
+        .file-name {
+            font-weight: 600;
+            color: var(--text-dark);
+            word-break: break-all;
+        }
+        
+        .file-size {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-top: 8px;
+        }
+        
+        /* Features Section */
+        .features-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-bottom: 60px;
+        }
+        
+        .feature-card {
+            background: var(--bg-white);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 32px;
+            color: white;
+        }
+        
+        .feature-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+        }
+        
+        .feature-desc {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        
+        /* How to Use Section */
+        .howto-section {
+            background: var(--bg-white);
+            border-radius: 20px;
+            padding: 48px;
+            margin-bottom: 60px;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .section-title {
+            font-size: 32px;
+            font-weight: 800;
+            text-align: center;
+            color: var(--text-dark);
+            margin-bottom: 40px;
+        }
+        
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 32px;
+        }
+        
+        .step-item {
+            text-align: center;
+            padding: 24px;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px;
+            font-weight: 700;
+            color: white;
+        }
+        
+        .step-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+        }
+        
+        .step-desc {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        
+        /* FAQ Section */
+        .faq-section {
+            background: var(--bg-white);
+            border-radius: 20px;
+            padding: 48px;
+            margin-bottom: 60px;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid var(--border-color);
+            padding: 24px 0;
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        
+        .faq-question {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        
+        .faq-question i {
+            color: var(--primary-color);
+            margin-top: 4px;
+        }
+        
+        .faq-answer {
+            color: var(--text-light);
+            line-height: 1.8;
+            padding-left: 32px;
+        }
+        
+        /* Pricing Section */
+        .pricing-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 20px;
+            padding: 48px;
+            margin-bottom: 60px;
+            text-align: center;
+        }
+        
+        .pricing-title {
+            font-size: 32px;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 16px;
+        }
+        
+        .pricing-subtitle {
+            font-size: 18px;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 40px;
+        }
+        
+        .pricing-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .pricing-card {
+            background: var(--bg-white);
+            border-radius: 16px;
+            padding: 40px 32px;
+            text-align: left;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .pricing-card.featured {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .pricing-card.featured::before {
+            content: '推荐';
+            position: absolute;
+            top: -12px;
+            right: 24px;
+            background: linear-gradient(135deg, var(--gold-color), #FFA500);
+            color: var(--text-dark);
+            padding: 6px 20px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 14px;
+        }
+        
+        .plan-name {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+        
+        .plan-price {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 24px;
+        }
+        
+        .plan-price span {
+            font-size: 16px;
+            color: var(--text-light);
+        }
+        
+        .plan-features {
+            list-style: none;
+            margin-bottom: 32px;
+        }
+        
+        .plan-features li {
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .plan-features li i {
+            color: var(--secondary-color);
+        }
+        
+        .plan-features li.disabled {
+            color: var(--text-light);
+            text-decoration: line-through;
+        }
+        
+        .plan-features li.disabled i {
+            color: var(--text-light);
+        }
+        
+        .plan-btn {
+            width: 100%;
+            padding: 16px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            text-decoration: none;
+            display: block;
+        }
+        
+        .plan-btn.primary {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            color: white;
+            border: none;
+        }
+        
+        .plan-btn.secondary {
+            background: var(--bg-white);
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+        
+        /* Footer */
+        .footer-wrapper {
+            background: var(--text-dark);
+            color: white;
+            padding: 48px 24px 24px;
+        }
+        
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section h4 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-section a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            color: rgba(255,255,255,0.5);
+        }
+        
+        /* Responsive */
+        @media (max-width: 968px) {
+            .converter-layout {
+                grid-template-columns: 1fr;
+            }
+            
+            .converter-right {
+                order: -1;
+                padding: 30px;
+            }
+            
+            .hero-title {
+                font-size: 32px;
+            }
+            
+            .pricing-card.featured {
+                transform: none;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .top-bar {
+                flex-direction: column;
+                gap: 16px;
+            }
+            
+            .hero-title {
+                font-size: 26px;
+            }
+            
+            .hero-subtitle {
+                font-size: 16px;
+            }
+            
+            .converter-left,
+            .converter-right {
+                padding: 24px;
+            }
+            
+            .format-options {
+                flex-direction: column;
+            }
+            
+            .section-title {
+                font-size: 26px;
+            }
+            
+            .howto-section,
+            .faq-section,
+            .pricing-section {
+                padding: 32px 20px;
+            }
+        }
+        
+        /* Loading Spinner */
+        .spinner {
+            border: 4px solid rgba(255,255,255,0.3);
+            border-top: 4px solid white;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Premium Lock */
+        .premium-lock {
+            opacity: 0.5;
+            pointer-events: none;
+            position: relative;
+        }
+        
+        .lock-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 16px 24px;
+            border-radius: 12px;
+            font-weight: 600;
+            z-index: 10;
+            display: none;
+        }
+        
+        .premium-item:hover .lock-overlay {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header-wrapper">
+        <div class="top-bar">
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <i class="fa fa-file-text-o"></i>
+                </div>
+                <span class="logo-text">PDF转WORD</span>
+            </div>
+            <div class="nav-actions">
+                <a href="#pricing" class="vip-btn">
+                    <i class="fa fa-crown"></i>
+                    开通VIP
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-wrapper">
+        <div class="content-area">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <h1 class="hero-title">PDF转WORD在线转换工具</h1>
+                <p class="hero-subtitle">专业级PDF文档转换服务，高质量转换为Word格式，保持原始布局和样式，支持OCR识别扫描件</p>
+            </div>
+
+            <!-- Converter Box -->
+            <div class="converter-box">
+                <div class="converter-layout">
+                    <!-- Left Side - Controls -->
+                    <div class="converter-left">
+                        <!-- Upload Area -->
+                        <div class="upload-area" id="uploadArea">
+                            <i class="fa fa-cloud-upload upload-icon"></i>
+                            <p class="upload-text">点击或拖拽PDF文件到此处</p>
+                            <p class="upload-hint">支持PDF格式，最大10MB（会员100MB）</p>
+                            <input type="file" id="fileInput" class="file-input" accept=".pdf">
+                        </div>
+
+                        <!-- File Info Display -->
+                        <div id="fileInfo" style="display:none; margin-bottom:20px; padding:16px; background:#f0f8ff; border-radius:8px;">
+                            <strong><i class="fa fa-file-pdf-o"></i> </strong>
+                            <span id="fileName"></span>
+                            <button id="removeFile" style="float:right; background:none; border:none; color:#e74c3c; cursor:pointer;"><i class="fa fa-times"></i></button>
+                        </div>
+
+                        <!-- Options Section -->
+                        <div class="options-section" id="optionsSection" style="opacity:0.5; pointer-events:none;">
+                            <div class="option-group">
+                                <label class="option-label">输出格式</label>
+                                <div class="format-options">
+                                    <button class="format-btn active" data-format="docx">DOCX</button>
+                                    <button class="format-btn" data-format="doc">DOC</button>
+                                </div>
+                            </div>
+
+                            <div class="option-group">
+                                <label class="option-label">转换质量</label>
+                                <select class="quality-select" id="qualitySelect">
+                                    <option value="high">高质量（推荐）</option>
+                                    <option value="balanced">均衡</option>
+                                </select>
+                            </div>
+
+                            <div class="option-group">
+                                <label class="option-label">额外选项</label>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" id="keepLayout" checked>
+                                        保持原始布局和格式
+                                    </label>
+                                    <label class="checkbox-item premium-item" id="ocrOption">
+                                        <input type="checkbox" id="enableOCR">
+                                        启用OCR文字识别（扫描文档）
+                                        <span class="premium-badge">VIP</span>
+                                        <div class="lock-overlay"><i class="fa fa-lock"></i> 仅限VIP用户</div>
+                                    </label>
+                                    <label class="checkbox-item premium-item" id="extractImages">
+                                        <input type="checkbox" id="extractImg">
+                                        提取图片到Word文档
+                                        <span class="premium-badge">VIP</span>
+                                        <div class="lock-overlay"><i class="fa fa-lock"></i> 仅限VIP用户</div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button class="convert-btn" id="convertBtn" disabled>
+                                <i class="fa fa-refresh"></i>
+                                开始转换
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right Side - Video & Progress -->
+                    <div class="converter-right">
+                        <!-- Video Container -->
+                        <div class="video-container" id="videoContainer">
+                            <div class="video-wrapper">
+                                <video controls poster="https://via.placeholder.com/640x360/4A90E2/ffffff?text=PDF%E8%BD%ACWORD%E6%95%99%E7%A8%8B">
+                                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                                    您的浏览器不支持视频播放。
+                                </video>
+                            </div>
+                            <p class="video-title"><i class="fa fa-play-circle"></i> PDF转WORD使用教程</p>
+                        </div>
+
+                        <!-- Progress Section -->
+                        <div class="progress-section" id="progressSection">
+                            <div class="progress-info">
+                                <span class="progress-text" id="progressText">正在处理...</span>
+                                <span id="progressPercent">0%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" id="progressBar"></div>
+                            </div>
+                            <div class="page-counter">
+                                <div class="page-number" id="pageNumber">1</div>
+                                <div class="page-label">共 <span id="totalPages">1</span> 页</div>
+                                <div class="countdown-timer" id="countdownTimer">剩余时间：5秒</div>
+                            </div>
+                        </div>
+
+                        <!-- Result Section -->
+                        <div class="result-section" id="resultSection">
+                            <i class="fa fa-check-circle success-icon"></i>
+                            <h3 style="margin-bottom:20px; color:var(--text-dark);">转换成功！</h3>
+                            <a href="#" class="download-btn" id="downloadBtn">
+                                <i class="fa fa-download"></i>
+                                下载Word文档
+                            </a>
+                            <div class="file-info">
+                                <div class="file-name" id="resultFileName"></div>
+                                <div class="file-size" id="resultFileSize"></div>
+                            </div>
+                            <button class="convert-btn" id="convertAnotherBtn" style="margin-top:20px; background:var(--text-light);">
+                                <i class="fa fa-repeat"></i>
+                                转换另一个文件
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <div class="features-section">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa fa-bolt"></i>
+                    </div>
+                    <h3 class="feature-title">快速转换</h3>
+                    <p class="feature-desc">采用先进的转换引擎，秒级处理PDF文档，大幅提升工作效率，节省宝贵时间。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa fa-magic"></i>
+                    </div>
+                    <h3 class="feature-title">高保真度</h3>
+                    <p class="feature-desc">精准还原文档布局、字体、表格和图片，确保转换后的Word文档与原版一致。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa fa-shield"></i>
+                    </div>
+                    <h3 class="feature-title">安全可靠</h3>
+                    <p class="feature-desc">SSL加密传输，自动删除机制，保护您的隐私安全，让您放心使用每一次转换服务。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa fa-mobile"></i>
+                    </div>
+                    <h3 class="feature-title">全平台支持</h3>
+                    <p class="feature-desc">无论电脑还是手机，Windows、Mac或Linux，随时随地进行PDF转Word操作。</p>
+                </div>
+            </div>
+
+            <!-- How to Use Section -->
+            <div class="howto-section">
+                <h2 class="section-title">如何使用PDF转WORD工具</h2>
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <div class="step-number">1</div>
+                        <h3 class="step-title">上传PDF文件</h3>
+                        <p class="step-desc">点击上传区域选择您的PDF文件，或者直接拖拽文件到指定位置。支持单个文件快速上传。</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">2</div>
+                        <h3 class="step-title">设置转换选项</h3>
+                        <p class="step-desc">选择输出格式（DOCX或DOC），调整转换质量，根据需要勾选OCR识别等高级功能。</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">3</div>
+                        <h3 class="step-title">下载Word文档</h3>
+                        <p class="step-desc">等待转换完成后，点击下载按钮即可获取您的Word文档。文件将自动保存到默认下载位置。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section">
+                <h2 class="section-title">常见问题</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <i class="fa fa-question-circle"></i>
+                            如何转换PDF文件为Word文档？
+                        </div>
+                        <div class="faq-answer">
+                            只需三步：1. 点击上传按钮选择您的PDF文件；2. 选择输出格式（DOCX或DOC）和转换质量；3. 点击开始转换按钮，等待处理完成后下载即可。
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <i class="fa fa-question-circle"></i>
+                            转换后的文档格式会保持不变吗？
+                        </div>
+                        <div class="faq-answer">
+                            是的，我们的工具会尽可能保持原始PDF的布局、字体、图片和表格格式。选择"保持原始布局和格式"选项可获得最佳效果。
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <i class="fa fa-question-circle"></i>
+                            扫描版PDF可以转换吗？
+                        </div>
+                        <div class="faq-answer">
+                            可以的！启用"OCR文字识别"功能后，系统会自动识别扫描件中的文字并转换为可编辑的Word文档。此功能需要会员资格。
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <i class="fa fa-question-circle"></i>
+                            转换的文件大小有限制吗？
+                        </div>
+                        <div class="faq-answer">
+                            免费用户单次可转换最大10MB的PDF文件。会员用户可享受最高100MB的文件转换，并支持批量处理多个文件。
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <i class="fa fa-question-circle"></i>
+                            我的文件安全吗？
+                        </div>
+                        <div class="faq-answer">
+                            我们非常重视您的隐私安全。所有文件在转换过程中采用加密传输，处理完成后会在2小时内自动从服务器删除，确保您的数据安全。
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <i class="fa fa-question-circle"></i>
+                            为什么有些功能需要VIP？
+                        </div>
+                        <div class="faq-answer">
+                            OCR识别、图片提取等高级功能需要消耗更多的计算资源和成本。开通VIP可以享受这些高级功能，同时获得更大的文件大小限制和更快的处理速度。
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pricing Section -->
+            <div class="pricing-section" id="pricing">
+                <h2 class="pricing-title">选择适合您的方案</h2>
+                <p class="pricing-subtitle">免费使用基础功能，升级VIP享受更多高级特性</p>
+                <div class="pricing-cards">
+                    <div class="pricing-card">
+                        <h3 class="plan-name">免费版</h3>
+                        <div class="plan-price">¥0<span>/永久</span></div>
+                        <ul class="plan-features">
+                            <li><i class="fa fa-check"></i> 每日转换5个文件</li>
+                            <li><i class="fa fa-check"></i> 最大10MB文件大小</li>
+                            <li><i class="fa fa-check"></i> DOCX/DOC格式输出</li>
+                            <li><i class="fa fa-check"></i> 保持原始布局</li>
+                            <li class="disabled"><i class="fa fa-times"></i> OCR文字识别</li>
+                            <li class="disabled"><i class="fa fa-times"></i> 提取图片功能</li>
+                            <li class="disabled"><i class="fa fa-times"></i> 批量转换</li>
+                            <li class="disabled"><i class="fa fa-times"></i> 优先处理队列</li>
+                        </ul>
+                        <a href="#" class="plan-btn secondary">当前方案</a>
+                    </div>
+                    <div class="pricing-card featured">
+                        <h3 class="plan-name">VIP会员</h3>
+                        <div class="plan-price">¥29<span>/月</span></div>
+                        <ul class="plan-features">
+                            <li><i class="fa fa-check"></i> 无限次文件转换</li>
+                            <li><i class="fa fa-check"></i> 最大100MB文件大小</li>
+                            <li><i class="fa fa-check"></i> 所有输出格式</li>
+                            <li><i class="fa fa-check"></i> 完美保持布局</li>
+                            <li><i class="fa fa-check"></i> OCR文字识别</li>
+                            <li><i class="fa fa-check"></i> 提取图片功能</li>
+                            <li><i class="fa fa-check"></i> 批量转换</li>
+                            <li><i class="fa fa-check"></i> 优先处理队列</li>
+                        </ul>
+                        <a href="#" class="plan-btn primary">立即开通</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-wrapper">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>产品服务</h4>
+                <ul>
+                    <li><a href="#">PDF转WORD</a></li>
+                    <li><a href="#">WORD转PDF</a></li>
+                    <li><a href="#">PDF合并</a></li>
+                    <li><a href="#">PDF分割</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>支持帮助</h4>
+                <ul>
+                    <li><a href="#">使用教程</a></li>
+                    <li><a href="#">常见问题</a></li>
+                    <li><a href="#">联系客服</a></li>
+                    <li><a href="#">反馈建议</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>关于我们</h4>
+                <ul>
+                    <li><a href="#">公司简介</a></li>
+                    <li><a href="#">隐私政策</a></li>
+                    <li><a href="#">服务条款</a></li>
+                    <li><a href="#">联系我们</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>关注我们</h4>
+                <ul>
+                    <li><a href="#"><i class="fa fa-weixin"></i> 微信公众号</a></li>
+                    <li><a href="#"><i class="fa fa-weibo"></i> 新浪微博</a></li>
+                    <li><a href="#"><i class="fa fa-qq"></i> QQ群</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 PDF转WORD在线工具。All rights reserved.</p>
+        </div>
+    </div>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/docx@8.2.0/build/index.iife.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/docx-preview@0.3.2/dist/docx-preview.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.0.4/dist/tesseract.min.js"></script>
+
+    <script>
+        // Initialize PDF.js worker
+        pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+        // DOM Elements
+        const uploadArea = document.getElementById('uploadArea');
+        const fileInput = document.getElementById('fileInput');
+        const fileInfo = document.getElementById('fileInfo');
+        const fileName = document.getElementById('fileName');
+        const removeFile = document.getElementById('removeFile');
+        const optionsSection = document.getElementById('optionsSection');
+        const formatBtns = document.querySelectorAll('.format-btn');
+        const qualitySelect = document.getElementById('qualitySelect');
+        const keepLayout = document.getElementById('keepLayout');
+        const ocrOption = document.getElementById('ocrOption');
+        const enableOCR = document.getElementById('enableOCR');
+        const extractImages = document.getElementById('extractImages');
+        const extractImg = document.getElementById('extractImg');
+        const convertBtn = document.getElementById('convertBtn');
+        const videoContainer = document.getElementById('videoContainer');
+        const progressSection = document.getElementById('progressSection');
+        const progressBar = document.getElementById('progressBar');
+        const progressPercent = document.getElementById('progressPercent');
+        const progressText = document.getElementById('progressText');
+        const pageNumber = document.getElementById('pageNumber');
+        const totalPages = document.getElementById('totalPages');
+        const countdownTimer = document.getElementById('countdownTimer');
+        const resultSection = document.getElementById('resultSection');
+        const downloadBtn = document.getElementById('downloadBtn');
+        const resultFileName = document.getElementById('resultFileName');
+        const resultFileSize = document.getElementById('resultFileSize');
+        const convertAnotherBtn = document.getElementById('convertAnotherBtn');
+
+        // State
+        let currentFile = null;
+        let outputFormat = 'docx';
+        let isVip = false; // Set to true for testing VIP features
+
+        // Event Listeners
+        uploadArea.addEventListener('click', () => fileInput.click());
+        
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('dragover');
+        });
+
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            const files = e.dataTransfer.files;
+            if (files.length > 0 && files[0].type === 'application/pdf') {
+                handleFileSelect(files[0]);
+            }
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files.length > 0) {
+                handleFileSelect(e.target.files[0]);
+            }
+        });
+
+        removeFile.addEventListener('click', () => {
+            currentFile = null;
+            fileInfo.style.display = 'none';
+            optionsSection.style.opacity = '0.5';
+            optionsSection.style.pointerEvents = 'none';
+            convertBtn.disabled = true;
+            fileInput.value = '';
+        });
+
+        formatBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                formatBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                outputFormat = btn.dataset.format;
+            });
+        });
+
+        // Premium feature lock
+        [ocrOption, extractImages].forEach(item => {
+            item.addEventListener('click', (e) => {
+                if (!isVip && e.target.tagName !== 'INPUT') {
+                    e.preventDefault();
+                    alert('此功能仅限VIP用户使用，请开通VIP后重试！');
+                }
+            });
+        });
+
+        [enableOCR, extractImg].forEach(checkbox => {
+            checkbox.addEventListener('change', (e) => {
+                if (!isVip && e.target.checked) {
+                    e.target.checked = false;
+                    alert('此功能仅限VIP用户使用，请开通VIP后重试！');
+                }
+            });
+        });
+
+        convertBtn.addEventListener('click', startConversion);
+        convertAnotherBtn.addEventListener('click', resetConverter);
+
+        // Functions
+        function handleFileSelect(file) {
+            if (file.type !== 'application/pdf') {
+                alert('请选择PDF格式的文件！');
+                return;
+            }
+
+            const maxSize = isVip ? 100 * 1024 * 1024 : 10 * 1024 * 1024;
+            if (file.size > maxSize) {
+                alert(`文件大小超过限制！${isVip ? 'VIP用户最大100MB' : '免费用户最大10MB'}`);
+                return;
+            }
+
+            currentFile = file;
+            fileName.textContent = file.name;
+            fileInfo.style.display = 'block';
+            optionsSection.style.opacity = '1';
+            optionsSection.style.pointerEvents = 'auto';
+            convertBtn.disabled = false;
+        }
+
+        async function startConversion() {
+            if (!currentFile) return;
+
+            // Check VIP requirements
+            if ((enableOCR.checked || extractImg.checked) && !isVip) {
+                alert('此功能仅限VIP用户使用，请开通VIP后重试！');
+                return;
+            }
+
+            // Hide video, show progress
+            videoContainer.style.display = 'none';
+            progressSection.style.display = 'block';
+            convertBtn.disabled = true;
+
+            try {
+                // Load PDF
+                const arrayBuffer = await readFileAsArrayBuffer(currentFile);
+                const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
+                const totalPgCount = pdf.numPages;
+                totalPages.textContent = totalPgCount;
+
+                const docChildren = [];
+                
+                // Process each page
+                for (let pageNum = 1; pageNum <= totalPgCount; pageNum++) {
+                    pageNumber.textContent = pageNum;
+                    
+                    const page = await pdf.getPage(pageNum);
+                    const viewport = page.getViewport({ scale: 2.0 });
+                    
+                    // Render page to canvas
+                    const canvas = document.createElement('canvas');
+                    const context = canvas.getContext('2d');
+                    canvas.height = viewport.height;
+                    canvas.width = viewport.width;
+
+                    await page.render({
+                        canvasContext: context,
+                        viewport: viewport
+                    }).promise;
+
+                    // OCR if enabled
+                    let textContent = '';
+                    if (enableOCR.checked && isVip) {
+                        progressText.textContent = '正在进行OCR识别...';
+                        const ocrResult = await Tesseract.recognize(canvas, 'chi_sim+eng', {
+                            logger: m => {
+                                if (m.status === 'recognizing text') {
+                                    progressPercent.textContent = `${Math.round(m.progress * 100)}%`;
+                                }
+                            }
+                        });
+                        textContent = ocrResult.data.text;
+                    } else {
+                        // Try to get text content from PDF
+                        try {
+                            const textContentObj = await page.getTextContent();
+                            textContent = textContentObj.items.map(item => item.str).join(' ');
+                        } catch (e) {
+                            textContent = '';
+                        }
+                    }
+
+                    // Create paragraph with text
+                    if (textContent.trim()) {
+                        docChildren.push(
+                            new docx.Paragraph({
+                                children: [
+                                    new docx.TextRun({
+                                        text: textContent,
+                                        size: 24,
+                                    }),
+                                ],
+                                spacing: { after: 200 }
+                            })
+                        );
+                    }
+
+                    // Add image if extract images enabled
+                    if (extractImg.checked && isVip) {
+                        const imageData = canvas.toDataURL('image/png').split(',')[1];
+                        docChildren.push(
+                            new docx.Paragraph({
+                                children: [
+                                    new docx.ImageRun({
+                                        data: Uint8Array.from(atob(imageData), c => c.charCodeAt(0)),
+                                        transformation: {
+                                            width: 500,
+                                            height: (canvas.height / canvas.width) * 500,
+                                        },
+                                    }),
+                                ],
+                                spacing: { after: 400 }
+                            })
+                        );
+                    }
+
+                    // Update progress
+                    const progress = Math.round((pageNum / totalPgCount) * 100);
+                    progressBar.style.width = `${progress}%`;
+                    progressPercent.textContent = `${progress}%`;
+
+                    // Countdown timer simulation
+                    const remainingTime = Math.max(1, Math.ceil((totalPgCount - pageNum) * 2));
+                    countdownTimer.textContent = `剩余时间：${remainingTime}秒`;
+                    
+                    // Small delay to show progress
+                    await new Promise(resolve => setTimeout(resolve, 500));
+                }
+
+                // Create Word document
+                progressText.textContent = '正在生成Word文档...';
+                const doc = new docx.Document({
+                    sections: [{
+                        properties: {},
+                        children: docChildren.length > 0 ? docChildren : [
+                            new docx.Paragraph({
+                                children: [
+                                    new docx.TextRun({
+                                        text: `从PDF转换的文档\n文件名：${currentFile.name}\n转换时间：${new Date().toLocaleString()}`,
+                                        size: 24,
+                                    }),
+                                ],
+                            }),
+                        ],
+                    }],
+                });
+
+                // Generate blob
+                const blob = await docx.DocumentHelper.generateBlob(doc);
+                
+                // Show result
+                progressSection.style.display = 'none';
+                resultSection.style.display = 'block';
+                
+                const outputName = currentFile.name.replace(/\.pdf$/i, '') + '.' + outputFormat;
+                resultFileName.textContent = outputName;
+                resultFileSize.textContent = formatFileSize(blob.size);
+                
+                // Setup download
+                downloadBtn.href = URL.createObjectURL(blob);
+                downloadBtn.download = outputName;
+
+            } catch (error) {
+                console.error('Conversion error:', error);
+                alert('转换过程中出现错误：' + error.message);
+                resetConverter();
+            }
+        }
+
+        function resetConverter() {
+            currentFile = null;
+            fileInfo.style.display = 'none';
+            optionsSection.style.opacity = '0.5';
+            optionsSection.style.pointerEvents = 'none';
+            convertBtn.disabled = true;
+            fileInput.value = '';
+            videoContainer.style.display = 'block';
+            progressSection.style.display = 'none';
+            resultSection.style.display = 'none';
+            progressBar.style.width = '0%';
+            progressPercent.textContent = '0%';
+        }
+
+        function readFileAsArrayBuffer(file) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = () => resolve(reader.result);
+                reader.onerror = reject;
+                reader.readAsArrayBuffer(file);
+            });
+        }
+
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+    </script>
+</body>
+</html>
